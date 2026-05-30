@@ -1,5 +1,7 @@
 let asciiChar = "॰१२३४५६७८९ङणधभघझढथफखगचजटडतनपबमयरलवशषसहअइउएओािुेो् ";
-let video; let vidw = 64; let vidh = 48; let scl = 10;
+let vidw = 96;
+let vidh = 54;
+let scl  = 20;   // 96×20=1920, 54×20=1080
 let w, h;
 
 function setup() {
