@@ -1,7 +1,7 @@
 let asciiChar = "॰१२३४५६७८९ङणधभघझढथफखगचजटडतनपबमयरलवशषसहअइउएओािुेो् ";
-let vidw = 48;  // was 64
-let vidh = 36;  // was 48
-let scl = 14;   // was 10
+let vidw = 240;
+let vidh = 135;
+let scl  = 8;
 let w, h;
 
 function setup() {
